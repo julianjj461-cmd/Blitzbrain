@@ -196,7 +196,7 @@ input,select,textarea{font-family:var(--bd)}
 .go{display:block;margin-top:14px;background:var(--ye);color:var(--bg);border-radius:0;height:auto;padding:14px 0 12px;font:400 12px var(--px);text-align:center}
 .eloB{background:none;border:0;padding:0;text-align:right;flex:none}.eloB b{display:block;font-size:15px;line-height:1.3;color:var(--tx)}.eloB small{font:400 7px var(--px);color:var(--mut);display:block;margin-top:6px}
 .btn.mt{padding:14px 4px 12px;gap:10px;border-radius:0;flex-direction:column;align-items:center;display:flex}.btn.mt span{font-size:26px;line-height:1}.btn.mt b{font:400 9px var(--px)}
-#dly,#mr,#m1,#m2,#m3,#m4{border-radius:0!important;transform:none!important;background:var(--pan)!important;color:var(--tx)!important;text-align:left}
+#dly,#mr,#m1,#m2,#m3,#m4,#mf{border-radius:0!important;transform:none!important;background:var(--pan)!important;color:var(--tx)!important;text-align:left}
 #dly{border-color:var(--ye)!important;box-shadow:6px 6px 0 var(--ye)!important;padding:16px 16px 18px!important}
 #dly b{font:400 13px/1.4 var(--px)!important;letter-spacing:0!important;margin-top:10px!important;color:var(--tx)}
 #dly>span:not(.pill):not(.go){font:700 15px/1.35 var(--bd)!important;color:var(--soft);font-weight:700}
@@ -204,9 +204,12 @@ input,select,textarea{font-family:var(--bd)}
 #mr b{font:400 12px var(--px)!important;color:var(--sh)}#mr small{font:700 14px var(--bd)!important;color:var(--soft);display:block;margin-top:8px}
 #m1,#m3,#m4{border-color:var(--cy)!important;box-shadow:none!important}#m1 b,#m3 b,#m4 b{color:var(--cy)}
 #m1:active,#m3:active,#m4:active{background:var(--pan2)!important;transform:none}
-#m2{border-color:var(--tx)!important;box-shadow:none!important}
-#m2 b{font:400 12px var(--px)!important;color:var(--tx)}#m2 small{font:700 14px var(--bd)!important;color:var(--soft);display:block;margin-top:8px}
-#m2 svg,.btn.mt span{color:var(--cy)}#mr svg{color:var(--sh)}
+#m2,
+#mf{border-color:var(--tx)!important;box-shadow:none!important}
+#m2 b,
+#mf b{font:400 12px var(--px)!important;color:var(--tx)}#m2 small,#mf small{font:700 14px var(--bd)!important;color:var(--soft);display:block;margin-top:8px}
+#m2 svg,.btn.mt span,
+#mf svg{color:var(--cy)}#mr svg{color:var(--sh)}
 .sub{margin:2px 0}
 /* Antippbares hervorheben (alle Designs) */
 .card,.rk{border:2px solid var(--dim)!important;box-shadow:none;background:var(--pan)}
@@ -215,8 +218,9 @@ input,select,textarea{font-family:var(--bd)}
 .chip,.fchip{border:2px solid var(--tx);box-shadow:3px 3px 0 var(--dim);background:var(--pan2)}
 .fcard{border:3px solid var(--tx);box-shadow:4px 4px 0 var(--dim)}
 #m1,#m3,#m4{box-shadow:5px 5px 0 var(--cy)!important}
-#m2{box-shadow:5px 5px 0 var(--tx)!important}
-#m1:active,#m2:active,#m3:active,#m4:active,#mr:active,#dly:active,.hb:active,.dp:active,.ar:active,.fcard:active{transform:translate(4px,4px)!important;box-shadow:1px 1px 0 var(--c,var(--cy))!important}
+#m2,
+#mf{box-shadow:5px 5px 0 var(--tx)!important}
+#m1:active,#m2:active,#m3:active,#m4:active,#mr:active,#dly:active,.hb:active,.dp:active,.ar:active,.fcard:active,#mf:active{transform:translate(4px,4px)!important;box-shadow:1px 1px 0 var(--c,var(--cy))!important}
 .tile:not(.sq):not(.hole){cursor:pointer}
 /* ===== Design D „Synthwave“ ===== */
 html[data-d=synth]{--bg:#12002b;--pan:#1a0638;--pan2:#2a0a52;--tx:#fff;--soft:#e3d4ff;--dim:#3a2266;--mut:#a98be0;--ink:#fff;--cy:#8fe9ff;--ye:#ffb02e;--yel:#ffb02e;--cyan:#8fe9ff;--pk:#ff4fd8;--pink:#ff4fd8;--acc:#ff4fd8;--sh:#ff4fd8;--red:#ff5a7a;--grn:#7cffb0;--b1:#1a0638;--b2:#2a0a52;--c1:#1a0638;--c2:#1a0638;--tb:#12002b;--g1:#12002b;--g2:#12002b}
@@ -251,7 +255,8 @@ html[data-d=synth] #mr{border-color:var(--cy)!important;box-shadow:0 0 18px #8fe
 html[data-d=synth] #mr b{color:var(--cy);text-shadow:0 0 8px #8fe9ff}
 html[data-d=synth] #m1,html[data-d=synth] #m3,html[data-d=synth] #m4{border-color:var(--ye)!important;box-shadow:0 0 14px #ffb02e88!important;border-radius:14px!important}
 html[data-d=synth] #m1 b,html[data-d=synth] #m3 b,html[data-d=synth] #m4 b,html[data-d=synth] .btn.mt span{color:var(--ye)}
-html[data-d=synth] #m2{border-radius:18px!important;border-color:#c9b8ff!important;box-shadow:0 0 14px #c9b8ff66!important}
+html[data-d=synth] #m2,
+html[data-d=synth] #mf{border-radius:18px!important;border-color:#c9b8ff!important;box-shadow:0 0 14px #c9b8ff66!important}
 html[data-d=synth] .tb.tabs{border-top:2px solid #ff4fd8;box-shadow:0 -6px 20px #ff4fd855;background:#12002b}
 html[data-d=synth] .tabs button span{filter:none;opacity:1}html[data-d=synth] .tabs button.on .pi img{filter:brightness(0)}html[data-d=synth] .tabs button.on{background:linear-gradient(180deg,#ff4fd8,#ffb02e)!important;color:#12002b!important}
 html[data-d=synth] .hb{border-radius:14px!important;border-color:#7a3cff!important;box-shadow:0 0 14px #7a3cff88!important}
@@ -306,8 +311,8 @@ html[data-d=term] .pill{font-size:20px;color:var(--acc)}
 html[data-d=term] .scr>.mid>div[style*="letter-spacing:.06em"]{font-size:20px!important}
 html[data-d=term] .go{background:var(--acc);color:#120b00;font-size:28px;padding:6px 0 2px;text-shadow:none}
 html[data-d=term] #mr{border:2px solid var(--acc)!important;box-shadow:none!important}
-html[data-d=term] #mr b,html[data-d=term] #m2 b{font:400 30px/1 var(--px)!important;color:var(--acc)}
-html[data-d=term] #mr small,html[data-d=term] #m2 small{font:400 22px var(--bd)!important;color:var(--soft)}
+html[data-d=term] #mr b,html[data-d=term] #m2 b,html[data-d=term] #mf b{font:400 30px/1 var(--px)!important;color:var(--acc)}
+html[data-d=term] #mr small,html[data-d=term] #m2 small,html[data-d=term] #mf small{font:400 22px var(--bd)!important;color:var(--soft)}
 html[data-d=term] .eloB b{font-size:32px;color:var(--acc)}html[data-d=term] .eloB small{font-size:18px}
 html[data-d=term] .btn.mt b{font-size:26px}
 html[data-d=term] .frk,html[data-d=term] .ftap{font-size:34px;box-shadow:none;border-color:var(--acc);color:var(--acc);background:transparent}
@@ -336,7 +341,8 @@ html[data-d=term] .scr .mid .big[style*="clamp(20px,6.5vw"]{font-size:44px!impor
 /* Design-Feinschliff 2.26 */
 #lvr .btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
 html[data-d=term] .btn{line-height:1.15}html[data-d=term] .hb{line-height:1.1}
-html[data-d=term] .btn:not(.ghost):not(.pink):not(#dly):not(#mr):not(#m2):not(.hb):not(.dp):not(.ar):not(.mt) .pi img,html[data-d=term] #thg .btn.sel .pi img,html[data-d=term] .btn.ghost[style*=outline] .pi img,html[data-d=term] #dsg .btn.sel .pi img,html[data-d=term] .rk.w .pi img{filter:brightness(0)}
+html[data-d=term] .btn:not(.ghost):not(.pink):not(#dly):not(#mr):not(#m2):not(.hb):not(.dp):not(.ar):not(.mt) .pi img,html[data-d=term] #thg .btn.sel .pi img,html[data-d=term] .btn.ghost[style*=outline] .pi img,html[data-d=term] #dsg .btn.sel .pi img,html[data-d=term] .rk.w .pi img,
+html[data-d=term] .btn:not(.ghost):not(.pink):not(#dly):not(#mr):not(#mf):not(.hb):not(.dp):not(.ar):not(.mt) .pi img{filter:brightness(0)}
 html[data-d=term] .tabs button{font-size:15px!important}
 .mtip{margin-top:auto;display:flex;align-items:center;gap:12px;padding:10px 12px;color:var(--soft);font:500 13px/1.35 var(--bd);border:2px dashed color-mix(in srgb,var(--acc) 35%,transparent)}.mtip .pi{flex:none;width:34px;height:34px}
 html[data-d=synth] .mtip{border-radius:14px;border-color:#7a3cff88}html[data-d=term] .mtip{font-size:19px;border-color:var(--dim)}
@@ -1025,7 +1031,7 @@ async function rankedHub(){if(needAcct(rankedHub))return;
  (async()=>{try{const L=await rpc('elo_top',{}),e=document.getElementById('rtop');if(!e)return;e.innerHTML=Array.isArray(L)&&L.length?L.slice(0,10).map((x,i)=>`<div class="rk${DB.acct&&skey(x.n)===skey(DB.acct.name)?' w':''}"><span>${i<3?['🥇','🥈','🥉'][i]:i+1}</span><b>${esc(x.n)}</b><span>${lgDot(x.r)}${x.r}</span><small>${x.w}/${x.g}</small></div>`).join(''):'Noch keine gewerteten Duelle – sei der Erste!'}catch(x){const e=document.getElementById('rtop');if(e)e.textContent='Nicht erreichbar.'}})();
 }
 function randGo(back){back=typeof back=='function'?back:menu;ac();if(needAcct(()=>randGo(back)))return;duelRandom(DB.acct.name,3,back)}
-function duelHub(){
+function duelHub(){return partyHub();
  app.innerHTML=`<div class="scr"><div class="hd"><button class="bk" id="bt" aria-label="Zurück">‹</button><h2 class="ar" style="margin:6px 0 0;--ac:#8be02e">🥊 1v1-Duell</h2></div><div class="mut">Zwei Spieler, jede Runde ein anderes Spiel – wer schneller ist, holt den Punkt.</div>
  <div class="mid" style="justify-content:flex-start;padding-top:6px">${hubBtn('h2','🌍','Mit Freund / Code','Duell eröffnen oder per Code beitreten','')}${hubBtn('h1','📱','Ein Handy','Reihum am selben Gerät','background:linear-gradient(180deg,#b9ff6b,#8be02e);box-shadow:0 6px 0 #4c8a0e')}<button class="btn ghost sm" id="h3">📊 Duell-Bilanz</button></div>${tabBar('play')}</div>`;
  $('#h1').onclick=duelSetup;$('#h2').onclick=()=>duelOnline();$('#h3').onclick=()=>duelStats();$('#bt').onclick=menu;
@@ -1391,18 +1397,18 @@ $('#pnf').onclick=()=>notifToggle($('#pnf'));$('#dnd').onclick=()=>{DB.dnd=!DB.d
 }
 async function profile(){if(!DB.acct){loginScreen(profile);return}await Promise.race([eloLoad(),new Promise(z=>setTimeout(z,800))]);
  const nm=DB.acct.name,sk=streakNow(nm),best=(DB.streak&&DB.streak[skey(nm)]||{}).best||sk.n;
- app.innerHTML=`<div class="scr"><h2 style="margin:6px 0 0"><span style="border-radius:50%;display:inline-block${ring(nm)}">${avTok(DB.av)||'👤'}</span> ${esc(nm)}</h2>${(()=>{const r=ELM[skey(nm)];if(r==null)return'';const lg=league(r);return`<div class="chips"><span class="chip">${lg.e} ${lg.n} · ${r} Elo</span></div>`})()}
- <div class="card" style="padding:12px"><b>🔥 Tagesserie</b><div style="margin-top:4px">${streakTxt(sk)}${sk.n?(sk.today?' ✔ heute gespielt':' – heute noch spielen!'):''}</div><div class="mut" style="margin-top:4px">🛡️ Serien-Schutz: ${sk.save?'<b style="color:var(--ye)">rettet gerade deine Serie – spiel heute!</b>':sk.fz?'diese Woche schon benutzt':'bereit – 1× pro Woche darfst du einen Tag verpassen'}</div><div class="mut" style="margin-top:2px">Rekord: ${best} Tage · 🥉 ab 3 · 🥈 ab 7 · 🥇 ab 30</div></div>
- <div class="card" style="padding:12px"><b>🙂 Avatar</b><div id="avg" style="display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:8px">${AVS.map(a=>`<button class="btn ghost sm vb${DB.av===a?' sel':''}" data-a="${a}" style="padding:6px 0;font-size:26px;width:auto;flex:none">${avTok(a)}</button>`).join('')}</div><div class="hint" id="avh"></div></div>
- <div class="card" id="ffs" style="padding:12px"><b>🎪 Free-for-All</b><div class="mut" style="margin-top:6px">Lade …</div></div>${CRN[skey(nm)]?`<div class="card" style="padding:12px"><b>🏅 Saison-Medaille</b><div style="margin-top:4px">${['','🥇 Platz 1','🥈 Platz 2','🥉 Platz 3'][CRN[skey(nm)]]} in einer vergangenen Ranked-Saison – du trägst die Medaille hinter deinem Namen und einen goldenen Glanz um den Avatar.</div></div>`:''}
+ app.innerHTML=`<div class="scr"><div style="display:flex;align-items:center;gap:12px;margin-top:6px"><button id="ava" aria-label="Avatar ändern" style="all:unset;cursor:pointer;position:relative;font-size:44px;line-height:1;border-radius:50%;display:inline-block${ring(nm)}">${avTok(DB.av)||'👤'}<small style="position:absolute;right:-6px;bottom:-4px;font-size:14px">✏️</small></button><h2 style="margin:0;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis">${esc(nm)}</h2></div>${(()=>{const r=ELM[skey(nm)];if(r==null)return'';const lg=league(r);return`<div class="chips"><span class="chip">${lg.e} ${lg.n} · ${r} Elo</span></div>`})()}
+ <div class="card" style="padding:12px"><div>${streakTxt(sk)}${sk.n?(sk.today?' ✔':' – heute noch spielen!'):''}</div><div class="mut" style="margin-top:4px">Rekord ${best} Tage · 🛡️ ${sk.save?'<b style="color:var(--ye)">Schutz rettet gerade deine Serie!</b>':sk.fz?'Schutz diese Woche benutzt':'Schutz bereit'}</div></div>
+ <div class="card" id="avc" style="padding:12px;display:none"><b>🙂 Avatar wählen</b><div id="avg" style="display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:8px">${AVS.map(a=>`<button class="btn ghost sm vb${DB.av===a?' sel':''}" data-a="${a}" style="padding:6px 0;font-size:26px;width:auto;flex:none">${avTok(a)}</button>`).join('')}</div><div class="hint" id="avh"></div></div>
+ ${CRN[skey(nm)]?`<div class="card" style="padding:12px"><b>🏅 Saison-Medaille</b><div style="margin-top:4px">${['','🥇 Platz 1','🥈 Platz 2','🥉 Platz 3'][CRN[skey(nm)]]} in einer vergangenen Ranked-Saison – du trägst die Medaille hinter deinem Namen und einen goldenen Glanz um den Avatar.</div></div>`:''}
  <div id="bwrap">${badgesCard()}</div>
  ${statsCard()}
  <div class="card" style="padding:12px"><b>🏆 Meine Bestzeiten</b><div id="pb" class="mut" style="margin-top:6px">Lade …</div></div>
  <button class="btn ghost" id="pd">📊 Duell-Bilanz</button>${tabBar('pr')}</div>`;
  $('#pd').onclick=()=>duelStats(profile);
- bindBdg();ffaStatLoad('ffs',true);
+ bindBdg();$('#ava').onclick=()=>{const c=$('#avc');c.style.display=c.style.display==='none'?'':'none';if(c.style.display!=='none')c.scrollIntoView({behavior:'smooth',block:'nearest'})};
  document.querySelectorAll('#avg button').forEach(b=>b.onclick=async()=>{const a=b.dataset.a,nw=DB.av===a?'':a,h=document.getElementById('avh');h.textContent='Speichere …';
-  try{const r=await rpc('set_avatar',{p_name:DB.acct.name,p_pin:DB.acct.pin,p_avatar:nw});if(r==='ok'){DB.av=nw;AV[skey(DB.acct.name)]=nw;save();document.querySelectorAll('#avg button').forEach(x=>x.classList.toggle('sel',x.dataset.a===nw));h.textContent=nw?'✔ Avatar gespeichert':'✔ Avatar entfernt';const t=document.querySelector('h2');if(t)t.textContent=(avTok(nw)||'👤')+' '+DB.acct.name}else h.textContent='❌ Anmeldung prüfen (PIN).'}
+  try{const r=await rpc('set_avatar',{p_name:DB.acct.name,p_pin:DB.acct.pin,p_avatar:nw});if(r==='ok'){DB.av=nw;AV[skey(DB.acct.name)]=nw;save();document.querySelectorAll('#avg button').forEach(x=>x.classList.toggle('sel',x.dataset.a===nw));h.textContent=nw?'✔ Avatar gespeichert':'✔ Avatar entfernt';const t=document.getElementById('ava');if(t)t.firstChild.textContent=avTok(nw)||'👤';setTimeout(()=>{const c=document.getElementById('avc');if(c)c.style.display='none'},500)}else h.textContent='❌ Anmeldung prüfen (PIN).'}
   catch(e){h.textContent=e.status==404?'⚠️ Avatar-Funktion fehlt noch in Supabase (SQL einrichten).':'⚠️ Server nicht erreichbar.'}});
  const[pb,tm,rows]=await Promise.allSettled([rpc('player_bests',{p_name:nm}),rpc('get_team',{p_name:nm}),sbBest(null)]);
  if(!document.getElementById('pb'))return;
@@ -1474,7 +1480,8 @@ function bindBdg(){document.querySelectorAll('#bdg button').forEach(b=>b.onclick
 function achC(){const S0=DB.st||{},V=Object.values(S0),me=DB.acct?skey(DB.acct.name):'',sk=(DB.streak||{})[me]||{};const r=me&&ELM[me];if(r)DB.eloMax=Math.max(DB.eloMax||0,r);
  return{arcN:POOL().filter(k=>S0[k]&&S0[k].n).length,pool:POOL().length,cleanN:V.reduce((a,o)=>a+(o.c||0),0),maxN:Math.max(0,...V.map(o=>o.n)),fast:V.some(o=>o.b&&o.b<3000),hardN:Object.keys(DB.arc||{}).filter(x=>/#2$/.test(x)).length+(DB.hardN||0),eloMax:DB.eloMax||0,fzU:!!sk.fz}}
 function badgesCard(extra){const me=skey(DB.acct.name),ru=DB.runs||[],c={runs:ru.length,clean:ru.some(x=>x.pen===0),streak:bestStreak(),dw:Object.values(DB.h2h||{}).reduce((a,e)=>a+(e.w[me]||0),0),fr:DB.frN||0,q:DB.qn||0,firsts:0,online:0,ssw:DB.ssw||0,rkc:DB.rkc||0,...achC(),...(extra||{})},ok=BDG.filter(b=>b[3](c)).length;
- return`<div class="card" style="padding:12px"><b>🎖️ Abzeichen (${ok}/${BDG.length})</b><div id="bdg" style="display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:8px">${BDG.map(b=>`<button class="btn ghost sm" data-h="${b[1]} – ${b[2]}" style="padding:8px 2px;font-size:26px;width:auto;flex:none;${b[3](c)?'':'opacity:.3;filter:grayscale(1)'}">${b[0]}</button>`).join('')}</div><div class="hint" id="bdh">Tippe ein Abzeichen an.</div></div>`}
+ const bt=b=>`<button class="btn ghost sm" data-h="${b[1]} – ${b[2]}" style="padding:8px 2px;font-size:26px;width:auto;flex:none;${b[3](c)?'':'opacity:.3;filter:grayscale(1)'}">${b[0]}</button>`,got=BDG.filter(b=>b[3](c));
+ return`<div class="card" style="padding:12px"><b>🎖️ Abzeichen ${ok}/${BDG.length}</b><div id="bdg">${got.length?`<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px">${got.map(bt).join('')}</div>`:''}<details style="margin-top:8px"><summary style="cursor:pointer" class="mut">${got.length?'Alle ansehen':'Noch keins – alle ansehen'}</summary><div style="display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:8px">${BDG.map(bt).join('')}</div></details></div><div class="hint" id="bdh"></div></div>`}
 const bestStreak=()=>{if(!DB.acct)return 0;const e=(DB.streak||{})[skey(DB.acct.name)]||{};return Math.max(e.best||0,e.n||0)};
 const DSG={automat:{n:'Automat',e:'🕹️',u:0,th:'std'},synth:{n:'Synthwave',e:'🌆',u:5,bg:'#12002b'},term:{n:'Terminal',e:'📟',u:14,bg:'#070400'}};
 const dsgOk=k=>(DB.acct&&skey(DB.acct.name)==='admin')||DSG[k].u<=bestStreak();
@@ -1596,10 +1603,7 @@ function menu(){NBK=null;S.fi=false;S.bots=null;applyTheme();avLoad();ibLoad();S
  <div class="mid" style="gap:16px;justify-content:flex-start;padding-top:6px">
  <button id="dly" class="btn st1" style="background:var(--acc);text-align:left;padding:16px 18px;border-radius:22px;box-shadow:5px 5px 0 var(--ink);transform:rotate(-1.2deg)"><span class="pill">&#9632; HEUTE</span><b style="display:block;margin-top:10px">TAGESAUFGABE</b><span style="display:block;font-size:15px;font-weight:500;margin-top:6px;line-height:1.3">${sk?(sk.today?'✔ Heute gespielt · ':'')+streakTxt(sk):'3 neue Spiele jeden Tag – melde dich an'}</span><span style="display:block;font-size:14px;font-weight:800;margin-top:4px">${qLine()}</span><span class="go">&#9654; START</span></button>
  <button id="mr" class="btn" style="background:#ff6fa8;display:flex;align-items:center;justify-content:space-between;text-align:left;padding:14px 16px;border-radius:22px;box-shadow:5px 5px 0 var(--ink);transform:rotate(.8deg)"><span style="display:flex;align-items:center;gap:12px"><span style="line-height:1;flex:none;font-size:34px">🏆</span><span><b style="display:block;font-size:26px;line-height:1">RANKED</b><small id="mrs" style="font-weight:500;font-size:14px">Zufälliger Gegner · 3 Spiele</small></span></span><span class="eloB"><b id="mre">–</b><small>ELO</small></span></button>
- <div style="font:400 8px var(--px);color:var(--mut);letter-spacing:.06em;margin:8px 2px -4px">&#9632; MIT FREUNDEN</div>
- <div class="grid g3" style="gap:12px"><button class="btn mt" id="m4" style="background:#4d8bff;transform:rotate(-1.5deg)"><span><i style="font-style:normal;font-size:30px;line-height:1">⚔️</i></span><b>DUELL</b></button>
- <button class="btn mt" id="m3" style="background:#3ddc97;transform:rotate(1deg)"><span><i style="font-style:normal;font-size:30px;line-height:1">⚡</i></span><b>CHALL.</b></button>
- <button class="btn mt" id="m1" style="background:#ff8a3d;transform:rotate(-.6deg)"><span><i style="font-style:normal;font-size:30px;line-height:1">👥</i></span><b>PARTY</b></button></div>
+ <button class="btn" id="mf" style="background:#ff8a3d;display:flex;align-items:center;justify-content:space-between;text-align:left;padding:14px 16px;border-radius:22px;box-shadow:5px 5px 0 var(--ink);transform:rotate(-.6deg)"><span style="display:flex;align-items:center;gap:12px"><span style="line-height:1;flex:none"><i style="font-style:normal;font-size:34px;line-height:1">👥</i></span><span><b style="display:block;font-size:24px;line-height:1">MIT FREUNDEN</b><small style="font-weight:500;font-size:14px">Duell · Party · Challenge</small></span></span><span style="font-size:28px;flex:none">›</span></button>
  <button class="btn" id="m2" style="background:#fff;display:flex;align-items:center;justify-content:space-between;text-align:left;padding:14px 16px;border-radius:22px;box-shadow:5px 5px 0 var(--ink);transform:rotate(-.5deg)"><span style="display:flex;align-items:center;gap:12px"><span style="line-height:1;flex:none"><i style="font-style:normal;font-size:34px;line-height:1">🎮</i></span><span><b style="display:block;font-size:24px;line-height:1">ARCADE</b><small style="font-weight:500;font-size:14px">${POOL().length} Minispiele zum Üben</small></span></span>${ar()}</button>
  <div class="mtip">⟦mascot⟧<span>${MTIPS[Math.random()*MTIPS.length|0]}</span></div></div>
  ${tabBar('play')}</div>`;
@@ -1612,7 +1616,7 @@ function menu(){NBK=null;S.fi=false;S.bots=null;applyTheme();avLoad();ibLoad();S
  fpFloat();
  {const b=document.getElementById('ac');if(b)b.onclick=()=>{ac();loginScreen(menu)}}
  $('#dly').onclick=()=>{ac();daily()};
- $('#m1').onclick=()=>{ac();partyHub()};$('#m2').onclick=()=>{ac();arcLevel()};$('#m3').onclick=()=>{ac();fernChallenge()};$('#m4').onclick=()=>{ac();duelHub()};$('#mr').onclick=()=>{ac();rankedHub()};
+ $('#mf').onclick=()=>{ac();partyHub()};$('#m2').onclick=()=>{ac();arcLevel()};$('#mr').onclick=()=>{ac();rankedHub()};
 }
 function arcLevel(){
  const cnt=i=>Object.keys(DB.arc||{}).filter(x=>i==1?!x.includes('#'):x.endsWith('#'+i)).length;
@@ -1635,7 +1639,7 @@ function statsCard(){const S0=DB.st||{},L=Object.keys(S0).filter(k=>STG[k]&&S0[k
  const srt=[...ok].sort((a,b)=>q(a)-q(b)||av(a)-av(b)),top=srt.slice(0,Math.min(3,Math.ceil(srt.length/2))),low=[...ok].sort((a,b)=>q(b)-q(a)||av(b)-av(a)).filter(k=>q(k)>0&&!top.includes(k)).slice(0,3);
  const row=k=>{const o=S0[k];return`<div style="display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px dashed color-mix(in srgb,var(--mut) 30%,transparent)"><span style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${STG[k].emoji} ${STG[k].name}</span><span class="mut" style="white-space:nowrap;font-size:12px">${o.n}× · Ø ${f3(av(k))} · ${(o.e/o.n).toFixed(1).replace('.',',')} F.</span></div>`};
  const tot=L.reduce((a,k)=>a+S0[k].n,0),te=L.reduce((a,k)=>a+S0[k].e,0);
- return`<div class="card" style="padding:12px"><b>📊 Meine Spiele</b><div class="mut" style="margin:4px 0 8px">${tot} Runden in ${L.length} Spielen · Ø ${(te/tot).toFixed(1).replace('.',',')} Fehler pro Spiel</div>
+ return`<div class="card" style="padding:12px"><b>📊 Meine Spiele</b><div class="mut" style="margin:4px 0 8px">${tot} Runden in ${L.length} ${L.length==1?'Spiel':'Spielen'} · Ø ${(te/tot).toFixed(1).replace('.',',')} Fehler pro Spiel</div>
  ${top.length?`<div style="font-weight:800;margin-top:4px">💪 Stärken</div>${top.map(row).join('')}`:''}${low.length?`<div style="font-weight:800;margin-top:10px">🎯 Üben</div>${low.map(row).join('')}`:''}
  <details style="margin-top:10px"><summary style="cursor:pointer">Alle Spiele (${L.length})</summary>${[...L].sort((a,b)=>S0[b].n-S0[a].n).map(row).join('')}</details>${ok.length?'':'<div class="hint">Stärken & Schwächen erscheinen, sobald du ein Spiel 2× gespielt hast.</div>'}</div>`}
 const arcRnd=x=>{const P=POOL().filter(k=>k!==x);return P[Math.random()*P.length|0]};
@@ -2048,10 +2052,13 @@ function adminPlayer(p){if(!p)return adminScreen();
  admArm($('#aw'),'',async()=>{try{const r=String(await call('admin_wipe'));if(r.startsWith('ok:')){sfx('ok');say('🧹 '+esc(r.slice(3))+' Ergebnisse und die Elo-Wertung von '+esc(p.n)+' gelöscht.');p.res=0;p.elo=null}else say('❌ Das hat nicht geklappt ('+esc(r)+').')}catch(e){say('⚠️ Server nicht erreichbar.')}})}
 
 function partyHub(){S.code=null;S.room=null;S.fi=false;
- app.innerHTML=`<div class="scr"><div class="hd"><button class="bk" id="bt" aria-label="Zurück">‹</button><h2 class="ar" style="margin:6px 0 0;--ac:#ff5aa5">👥 Party</h2></div><div class="mut">Für Gruppen – wie wollt ihr spielen?</div>
- <div class="mid" style="justify-content:flex-start;padding-top:6px">${hubBtn('p1','📱','Ein Handy','Das Handy wandert reihum – auch ohne Internet','background:linear-gradient(180deg,#ff7ab8,#ff3d96);box-shadow:0 6px 0 #a1155c;color:var(--ink)')}${hubBtn('p5','🌍','Jeder am eigenen Handy','Online mit Code – alle sind live dabei','background:linear-gradient(180deg,#6ff0ff,#27e1ff);box-shadow:0 6px 0 #0a7f94')}</div>${tabBar('play')}</div>`;
- $('#p1').onclick=()=>{ac();home()};$('#p5').onclick=()=>{ac();partyOnline()};$('#bt').onclick=menu}
-function partyOnline(){S.code=null;S.room=null;
+ const o=(id,e,t,sb)=>`<button class="btn ghost" id="${id}" style="display:flex;align-items:center;gap:14px;padding:14px;text-align:left"><span style="font-size:34px;flex:none;line-height:1">${e}</span><span style="flex:1;min-width:0"><b style="display:block;font-size:14px;line-height:1.3">${t}</b><small style="opacity:.8">${sb}</small></span><span style="font-size:22px;opacity:.5;flex:none">›</span></button>`;
+ app.innerHTML=`<div class="scr"><div class="hd"><button class="bk" id="bt" aria-label="Zurück">‹</button><h2 class="ar" style="margin:6px 0 0;--ac:#ff8a3d">👥 Mit Freunden</h2></div>
+ <div style="font-weight:800;margin-top:4px">Zusammen an einem Handy</div>${o('p1','📱','Reihum spielen','Ohne Internet – das Handy wandert weiter')}
+ <div style="font-weight:800;margin-top:8px">Jeder am eigenen Handy</div>${o('p6','⚔️','1-gegen-1 Duell','Freund herausfordern oder Code eingeben')}${o('p4','🎪','Free-for-All','Alle gegen alle, live – auch mit Bots')}${o('p2','🏠','Raum','Gleiche Spiele für alle, beste Gesamtzeit gewinnt')}${o('p3','⚡','Challenge','Gleicher Code – jeder spielt, wann er will')}
+ <button class="btn ghost sm" id="p7" style="margin-top:6px">📊 Duell-Bilanz</button>${tabBar('play')}</div>`;
+ $('#p1').onclick=()=>{ac();home()};$('#p6').onclick=()=>{ac();duelOnline()};$('#p4').onclick=()=>{ac();ffaHub()};$('#p2').onclick=()=>{ac();fernRoom()};$('#p3').onclick=()=>{ac();fernChallenge()};$('#p7').onclick=()=>duelStats(partyHub);$('#bt').onclick=menu}
+function partyOnline(){return partyHub();S.code=null;S.room=null;
  app.innerHTML=`<div class="scr"><div class="hd"><button class="bk" id="bt" aria-label="Zurück">‹</button><h2 class="ar" style="margin:6px 0 0;--ac:#27e1ff">🌍 Online spielen</h2></div><div class="mut">Alle treten mit einem Code bei. Wähle, wie ihr spielen wollt:</div>
  <div class="mid" style="justify-content:flex-start;padding-top:6px">${hubBtn('p4','🎪','Free-for-All','Alle gegen alle, live. Jede Runde zählt Punkte. Auch mit Bots spielbar.','background:linear-gradient(180deg,#8dffc4,#3dffa0);box-shadow:0 6px 0 #0f8a55')}${hubBtn('p2','🏠','Raum','Gleiche Spiele für alle. Wer insgesamt die beste Zeit hat, gewinnt.','background:linear-gradient(180deg,#6ff0ff,#27e1ff);box-shadow:0 6px 0 #0a7f94')}${hubBtn('p3','⚡','Schnell-Challenge','Gleicher Code, jeder spielt, wann er will – ohne gleichzeitig online zu sein.','')}</div>${tabBar('play')}</div>`;
  $('#p4').onclick=()=>{ac();ffaHub()};$('#p2').onclick=()=>{ac();fernRoom()};$('#p3').onclick=()=>{ac();fernChallenge()};$('#bt').onclick=partyHub}
@@ -2343,7 +2350,7 @@ function pixSkin(){document.querySelectorAll('.pi').forEach(e=>{const n=e.datase
  new MutationObserver(()=>pixSkin()).observe(document.documentElement,{attributes:true,attributeFilter:['data-d']});
  pix(document.body)}
 /*PIXICON-END*/
-const BBV='2026-11-13-83';const BVN='2.31.1';/* BVN = Anzeige-Versionsnummer (bei Updates hochzählen), BBV = interne Update-Kennung (immer ändern) */{const e=document.getElementById('ver');if(e)e.textContent='v'+BVN}let updPend=null,updT=0;
+const BBV='2026-11-27-84';const BVN='2.32.0';/* BVN = Anzeige-Versionsnummer (bei Updates hochzählen), BBV = interne Update-Kennung (immer ändern) */{const e=document.getElementById('ver');if(e)e.textContent='v'+BVN}let updPend=null,updT=0;
 function updTry(){if(!updPend)return;
  if(document.getElementById('m1')){clearInterval(updT);try{sessionStorage.setItem('bbu',updPend)}catch(e){}
   const o=document.createElement('div');o.style.cssText='position:fixed;inset:0;z-index:99999;background:#1a0b4bf2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--ink);font-weight:800;text-align:center';
